@@ -1,0 +1,23 @@
+# Ignorar ambientes virtuais
+.lab-dio/
+.venv/
+venv/
+env/
+ENV/
+
+# Ignorar pastas geradas pelo ADK
+.adk/
+__pycache__/
+*.pyc
+
+# Ignorar variáveis de ambiente (MUITO IMPORTANTE para não vazar suas chaves de API)
+.env
+.env.*
+
+# Ignorar arquivos do VS Code / Cursor
+.vscode/
+.cursor/
+
+# Ignorar arquivos de sistema operacional
+.DS_Store
+Thumbs.db
